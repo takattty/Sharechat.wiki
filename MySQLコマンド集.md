@@ -11,3 +11,8 @@
 
 ### テーブルの表示
 ``show tables;``
+
+### パスワード変更
+``mysql > USE mysql;``
+
+``mysql > ALTER USER 'root'@'localhost' identified BY 'hoge';``
