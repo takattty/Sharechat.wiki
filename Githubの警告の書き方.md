@@ -55,7 +55,10 @@ For more information
 If you have any questions or comments about this advisory, search for a relevant issue in the jQuery repo. If you don't find an answer, open a new issue.
 
 
-
+# まねしたい所
+- ゴールが明確（最初でどうしたらいいかわかるし、どんな状態が解決出来た状態なのかがはっきりしている）
+- どんな影響があるか具体的にわかる
+- 参照先も提示している
 
 
 
